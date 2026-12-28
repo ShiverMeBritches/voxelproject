@@ -1,0 +1,647 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82411679cfdb7cb4aad69d985db071e4, type: 3}
+  m_Name: BlockDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::VoxelGame.Engine.BlockDatabase
+  blocks:
+  - name: Air
+    isSolid: 0
+    hardness: 0
+    requiredToolTier: 0
+    blastResistance: 1
+    dropItem: 
+    topColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    sideColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    bottomColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.12
+    sideHasTopStrip: 0
+    style: 0
+    topTile: 0
+    sideTile: 1
+    bottomTile: 2
+    materialSlice: 0
+    topMaterialSlice: 0
+  - name: Grass
+    isSolid: 1
+    hardness: 0.6
+    requiredToolTier: 0
+    blastResistance: 0.6
+    dropItem: Dirt
+    topColor: {r: 0.3, g: 0.44, b: 0.17, a: 1}
+    sideColor: {r: 0.33, g: 0.24, b: 0.14, a: 1}
+    bottomColor: {r: 0.3, g: 0.21, b: 0.13, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.12
+    sideHasTopStrip: 1
+    style: 2
+    topTile: 3
+    sideTile: 4
+    bottomTile: 5
+    materialSlice: 2
+    topMaterialSlice: 1
+  - name: Dirt
+    isSolid: 1
+    hardness: 0.5
+    requiredToolTier: 0
+    blastResistance: 0.5
+    dropItem: 
+    topColor: {r: 0.33, g: 0.24, b: 0.14, a: 1}
+    sideColor: {r: 0.33, g: 0.24, b: 0.14, a: 1}
+    bottomColor: {r: 0.33, g: 0.24, b: 0.14, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.12
+    sideHasTopStrip: 0
+    style: 1
+    topTile: 6
+    sideTile: 7
+    bottomTile: 8
+    materialSlice: 2
+    topMaterialSlice: 2
+  - name: Stone
+    isSolid: 1
+    hardness: 1.5
+    requiredToolTier: 1
+    blastResistance: 1.5
+    dropItem: 
+    topColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    sideColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    bottomColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.16
+    sideHasTopStrip: 0
+    style: 0
+    topTile: 9
+    sideTile: 10
+    bottomTile: 11
+    materialSlice: 3
+    topMaterialSlice: 3
+  - name: Coal Ore
+    isSolid: 1
+    hardness: 2
+    requiredToolTier: 1
+    blastResistance: 2
+    dropItem: Coal
+    topColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    sideColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    bottomColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    accentColor: {r: 0.07, g: 0.07, b: 0.08, a: 1}
+    noiseAmount: 0.16
+    sideHasTopStrip: 0
+    style: 9
+    topTile: 12
+    sideTile: 13
+    bottomTile: 14
+    materialSlice: 4
+    topMaterialSlice: 4
+  - name: Copper Ore
+    isSolid: 1
+    hardness: 2.5
+    requiredToolTier: 1
+    blastResistance: 2
+    dropItem: 
+    topColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    sideColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    bottomColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    accentColor: {r: 0.72, g: 0.4, b: 0.17, a: 1}
+    noiseAmount: 0.16
+    sideHasTopStrip: 0
+    style: 9
+    topTile: 15
+    sideTile: 16
+    bottomTile: 17
+    materialSlice: 5
+    topMaterialSlice: 5
+  - name: Iron Ore
+    isSolid: 1
+    hardness: 3
+    requiredToolTier: 1
+    blastResistance: 2
+    dropItem: 
+    topColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    sideColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    bottomColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    accentColor: {r: 0.74, g: 0.6, b: 0.5, a: 1}
+    noiseAmount: 0.16
+    sideHasTopStrip: 0
+    style: 9
+    topTile: 18
+    sideTile: 19
+    bottomTile: 20
+    materialSlice: 6
+    topMaterialSlice: 6
+  - name: Gold Ore
+    isSolid: 1
+    hardness: 4
+    requiredToolTier: 2
+    blastResistance: 2.5
+    dropItem: 
+    topColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    sideColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    bottomColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    accentColor: {r: 0.92, g: 0.74, b: 0.16, a: 1}
+    noiseAmount: 0.16
+    sideHasTopStrip: 0
+    style: 9
+    topTile: 21
+    sideTile: 22
+    bottomTile: 23
+    materialSlice: 7
+    topMaterialSlice: 7
+  - name: Diamond Ore
+    isSolid: 1
+    hardness: 5
+    requiredToolTier: 3
+    blastResistance: 3
+    dropItem: 
+    topColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    sideColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    bottomColor: {r: 0.34, g: 0.34, b: 0.37, a: 1}
+    accentColor: {r: 0.35, g: 0.88, b: 0.92, a: 1}
+    noiseAmount: 0.16
+    sideHasTopStrip: 0
+    style: 9
+    topTile: 24
+    sideTile: 25
+    bottomTile: 26
+    materialSlice: 8
+    topMaterialSlice: 8
+  - name: Bedrock
+    isSolid: 1
+    hardness: 0
+    requiredToolTier: 99
+    blastResistance: 9999
+    dropItem: '-'
+    topColor: {r: 0.12, g: 0.12, b: 0.14, a: 1}
+    sideColor: {r: 0.12, g: 0.12, b: 0.14, a: 1}
+    bottomColor: {r: 0.12, g: 0.12, b: 0.14, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.3
+    sideHasTopStrip: 0
+    style: 0
+    topTile: 27
+    sideTile: 28
+    bottomTile: 29
+    materialSlice: 9
+    topMaterialSlice: 9
+  - name: Sand
+    isSolid: 1
+    hardness: 0.5
+    requiredToolTier: 0
+    blastResistance: 0.5
+    dropItem: 
+    topColor: {r: 0.66, g: 0.6, b: 0.45, a: 1}
+    sideColor: {r: 0.66, g: 0.6, b: 0.45, a: 1}
+    bottomColor: {r: 0.66, g: 0.6, b: 0.45, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.12
+    sideHasTopStrip: 0
+    style: 3
+    topTile: 30
+    sideTile: 31
+    bottomTile: 32
+    materialSlice: 10
+    topMaterialSlice: 10
+  - name: Gravel
+    isSolid: 1
+    hardness: 0.6
+    requiredToolTier: 0
+    blastResistance: 0.6
+    dropItem: 
+    topColor: {r: 0.42, g: 0.4, b: 0.38, a: 1}
+    sideColor: {r: 0.42, g: 0.4, b: 0.38, a: 1}
+    bottomColor: {r: 0.42, g: 0.4, b: 0.38, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.3
+    sideHasTopStrip: 0
+    style: 4
+    topTile: 33
+    sideTile: 34
+    bottomTile: 35
+    materialSlice: 11
+    topMaterialSlice: 11
+  - name: Planks
+    isSolid: 1
+    hardness: 1
+    requiredToolTier: 0
+    blastResistance: 1.5
+    dropItem: 
+    topColor: {r: 0.48, g: 0.35, b: 0.2, a: 1}
+    sideColor: {r: 0.48, g: 0.35, b: 0.2, a: 1}
+    bottomColor: {r: 0.48, g: 0.35, b: 0.2, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.08
+    sideHasTopStrip: 0
+    style: 5
+    topTile: 36
+    sideTile: 37
+    bottomTile: 38
+    materialSlice: 12
+    topMaterialSlice: 12
+  - name: Log
+    isSolid: 1
+    hardness: 1.2
+    requiredToolTier: 0
+    blastResistance: 1.5
+    dropItem: 
+    topColor: {r: 0.36, g: 0.27, b: 0.16, a: 1}
+    sideColor: {r: 0.26, g: 0.18, b: 0.1, a: 1}
+    bottomColor: {r: 0.36, g: 0.27, b: 0.16, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.12
+    sideHasTopStrip: 0
+    style: 6
+    topTile: 39
+    sideTile: 40
+    bottomTile: 41
+    materialSlice: 13
+    topMaterialSlice: 13
+  - name: Leaves
+    isSolid: 1
+    hardness: 0.2
+    requiredToolTier: 0
+    blastResistance: 0.2
+    dropItem: 
+    topColor: {r: 0.16, g: 0.34, b: 0.13, a: 1}
+    sideColor: {r: 0.16, g: 0.34, b: 0.13, a: 1}
+    bottomColor: {r: 0.16, g: 0.34, b: 0.13, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.28
+    sideHasTopStrip: 0
+    style: 7
+    topTile: 42
+    sideTile: 43
+    bottomTile: 44
+    materialSlice: 14
+    topMaterialSlice: 14
+  - name: Clay
+    isSolid: 1
+    hardness: 0.6
+    requiredToolTier: 0
+    blastResistance: 0.6
+    dropItem: 
+    topColor: {r: 0.45, g: 0.47, b: 0.52, a: 1}
+    sideColor: {r: 0.45, g: 0.47, b: 0.52, a: 1}
+    bottomColor: {r: 0.45, g: 0.47, b: 0.52, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.12
+    sideHasTopStrip: 0
+    style: 8
+    topTile: 45
+    sideTile: 46
+    bottomTile: 47
+    materialSlice: 15
+    topMaterialSlice: 15
+  - name: Regolith
+    isSolid: 1
+    hardness: 0.4
+    requiredToolTier: 0
+    blastResistance: 0.5
+    dropItem: 
+    topColor: {r: 0.48, g: 0.46, b: 0.44, a: 1}
+    sideColor: {r: 0.48, g: 0.46, b: 0.44, a: 1}
+    bottomColor: {r: 0.48, g: 0.46, b: 0.44, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.12
+    sideHasTopStrip: 0
+    style: 1
+    topTile: 48
+    sideTile: 49
+    bottomTile: 50
+    materialSlice: 16
+    topMaterialSlice: 16
+  - name: Snow
+    isSolid: 1
+    hardness: 0.3
+    requiredToolTier: 0
+    blastResistance: 0.3
+    dropItem: 
+    topColor: {r: 0.88, g: 0.9, b: 0.95, a: 1}
+    sideColor: {r: 0.88, g: 0.9, b: 0.95, a: 1}
+    bottomColor: {r: 0.88, g: 0.9, b: 0.95, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.12
+    sideHasTopStrip: 0
+    style: 8
+    topTile: 51
+    sideTile: 52
+    bottomTile: 53
+    materialSlice: 17
+    topMaterialSlice: 17
+  - name: Basalt
+    isSolid: 1
+    hardness: 1.8
+    requiredToolTier: 1
+    blastResistance: 2
+    dropItem: 
+    topColor: {r: 0.2, g: 0.19, b: 0.2, a: 1}
+    sideColor: {r: 0.2, g: 0.19, b: 0.2, a: 1}
+    bottomColor: {r: 0.2, g: 0.19, b: 0.2, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.2
+    sideHasTopStrip: 0
+    style: 0
+    topTile: 54
+    sideTile: 55
+    bottomTile: 56
+    materialSlice: 18
+    topMaterialSlice: 18
+  - name: Lava
+    isSolid: 1
+    hardness: 0.8
+    requiredToolTier: 0
+    blastResistance: 1
+    dropItem: '-'
+    topColor: {r: 1, g: 0.42, b: 0.06, a: 1}
+    sideColor: {r: 1, g: 0.42, b: 0.06, a: 1}
+    bottomColor: {r: 1, g: 0.42, b: 0.06, a: 1}
+    accentColor: {r: 0, g: 0, b: 0, a: 0}
+    noiseAmount: 0.2
+    sideHasTopStrip: 0
+    style: 10
+    topTile: 57
+    sideTile: 58
+    bottomTile: 59
+    materialSlice: 19
+    topMaterialSlice: 19
+  tools:
+  - name: Stone Pickaxe
+    tier: 1
+    miningSpeed: 1
+    digRadius: 0.65
+    headColor: {r: 0.45, g: 0.45, b: 0.48, a: 1}
+    handleColor: {r: 0.45, g: 0.3, b: 0.15, a: 1}
+    headTile: 60
+    handleTile: 61
+  - name: Iron Pickaxe
+    tier: 2
+    miningSpeed: 1.8
+    digRadius: 0.75
+    headColor: {r: 0.72, g: 0.72, b: 0.76, a: 1}
+    handleColor: {r: 0.45, g: 0.3, b: 0.15, a: 1}
+    headTile: 62
+    handleTile: 63
+  - name: Diamond Pickaxe
+    tier: 3
+    miningSpeed: 3
+    digRadius: 0.9
+    headColor: {r: 0.35, g: 0.85, b: 0.9, a: 1}
+    handleColor: {r: 0.45, g: 0.3, b: 0.15, a: 1}
+    headTile: 64
+    handleTile: 65
+  explosives:
+  - name: Dynamite
+    fuseSeconds: 3
+    radius: 4
+    power: 3.5
+    dropChance: 0.5
+    bodyColor: {r: 0.8, g: 0.1, b: 0.1, a: 1}
+    bodyTile: 66
+  - name: Big Dynamite
+    fuseSeconds: 4
+    radius: 7
+    power: 6
+    dropChance: 0.5
+    bodyColor: {r: 0.5, g: 0.05, b: 0.05, a: 1}
+    bodyTile: 67
+  - name: RPG Rocket
+    fuseSeconds: 6
+    radius: 3.5
+    power: 5
+    dropChance: 0.4
+    bodyColor: {r: 0.25, g: 0.3, b: 0.2, a: 1}
+    bodyTile: 68
+  weapons:
+  - name: Laser Cutter
+    kind: 2
+    fireRate: 12
+    range: 40
+    breakRadius: 0.42
+    maxBreakTier: 1
+    explosive: 
+    projectileSpeed: 28
+    bodyColor: {r: 0.24, g: 0.26, b: 0.3, a: 1}
+    accentColor: {r: 0.2, g: 0.95, b: 1, a: 1}
+    bodyTile: 69
+    accentTile: 70
+  - name: Assault Rifle
+    kind: 0
+    fireRate: 9
+    range: 60
+    breakRadius: 0.35
+    maxBreakTier: 1
+    explosive: 
+    projectileSpeed: 28
+    bodyColor: {r: 0.17, g: 0.18, b: 0.2, a: 1}
+    accentColor: {r: 0.36, g: 0.3, b: 0.22, a: 1}
+    bodyTile: 71
+    accentTile: 72
+  - name: RPG
+    kind: 1
+    fireRate: 0.7
+    range: 80
+    breakRadius: 0.35
+    maxBreakTier: 1
+    explosive: RPG Rocket
+    projectileSpeed: 28
+    bodyColor: {r: 0.24, g: 0.28, b: 0.22, a: 1}
+    accentColor: {r: 0.14, g: 0.14, b: 0.15, a: 1}
+    bodyTile: 73
+    accentTile: 74
+  items:
+  - name: Coal
+    color: {r: 0.08, g: 0.08, b: 0.09, a: 1}
+    tile: 75
+  - name: Iron Ingot
+    color: {r: 0.75, g: 0.75, b: 0.78, a: 1}
+    tile: 76
+  - name: Copper Ingot
+    color: {r: 0.8, g: 0.45, b: 0.2, a: 1}
+    tile: 77
+  - name: Gold Ingot
+    color: {r: 0.95, g: 0.78, b: 0.2, a: 1}
+    tile: 78
+  - name: Diamond
+    color: {r: 0.45, g: 0.92, b: 0.95, a: 1}
+    tile: 79
+  - name: Iron Plate
+    color: {r: 0.6, g: 0.6, b: 0.64, a: 1}
+    tile: 80
+  - name: Iron Gear
+    color: {r: 0.42, g: 0.42, b: 0.46, a: 1}
+    tile: 81
+  - name: Circuit
+    color: {r: 0.2, g: 0.6, b: 0.3, a: 1}
+    tile: 82
+  machines:
+  - name: Torch
+    kind: 0
+    sizeCells: {x: 1, y: 1, z: 1}
+    attachToWalls: 1
+    speed: 1
+    lightIntensity: 3
+    lightRange: 9
+    lightColor: {r: 1, g: 0.62, b: 0.28, a: 1}
+    lightCastsShadows: 1
+    primaryColor: {r: 0.35, g: 0.24, b: 0.12, a: 1}
+    secondaryColor: {r: 1, g: 0.55, b: 0.1, a: 1}
+    primaryTile: 83
+    secondaryTile: 84
+  - name: Conveyor Belt
+    kind: 1
+    sizeCells: {x: 1, y: 1, z: 1}
+    attachToWalls: 0
+    speed: 1.2
+    lightIntensity: 0
+    lightRange: 8
+    lightColor: {r: 1, g: 0.6, b: 0.25, a: 1}
+    lightCastsShadows: 0
+    primaryColor: {r: 0.16, g: 0.16, b: 0.18, a: 1}
+    secondaryColor: {r: 0.85, g: 0.7, b: 0.15, a: 1}
+    primaryTile: 85
+    secondaryTile: 86
+  - name: Smelter
+    kind: 2
+    sizeCells: {x: 1, y: 1, z: 1}
+    attachToWalls: 0
+    speed: 1
+    lightIntensity: 2.5
+    lightRange: 6
+    lightColor: {r: 1, g: 0.5, b: 0.15, a: 1}
+    lightCastsShadows: 0
+    primaryColor: {r: 0.22, g: 0.21, b: 0.22, a: 1}
+    secondaryColor: {r: 1, g: 0.45, b: 0.08, a: 1}
+    primaryTile: 87
+    secondaryTile: 88
+  - name: Assembler
+    kind: 3
+    sizeCells: {x: 1, y: 1, z: 1}
+    attachToWalls: 0
+    speed: 1
+    lightIntensity: 0
+    lightRange: 8
+    lightColor: {r: 1, g: 0.6, b: 0.25, a: 1}
+    lightCastsShadows: 0
+    primaryColor: {r: 0.25, g: 0.3, b: 0.36, a: 1}
+    secondaryColor: {r: 0.85, g: 0.7, b: 0.15, a: 1}
+    primaryTile: 89
+    secondaryTile: 90
+  recipes:
+  - machine: 2
+    inputs:
+    - item: Iron Ore
+      count: 1
+    output:
+      item: Iron Ingot
+      count: 1
+    seconds: 4
+  - machine: 2
+    inputs:
+    - item: Copper Ore
+      count: 1
+    output:
+      item: Copper Ingot
+      count: 1
+    seconds: 4
+  - machine: 2
+    inputs:
+    - item: Gold Ore
+      count: 1
+    output:
+      item: Gold Ingot
+      count: 1
+    seconds: 6
+  - machine: 2
+    inputs:
+    - item: Diamond Ore
+      count: 1
+    output:
+      item: Diamond
+      count: 1
+    seconds: 8
+  - machine: 3
+    inputs:
+    - item: Iron Ingot
+      count: 2
+    output:
+      item: Iron Plate
+      count: 1
+    seconds: 3
+  - machine: 3
+    inputs:
+    - item: Iron Plate
+      count: 3
+    output:
+      item: Iron Gear
+      count: 1
+    seconds: 4
+  - machine: 3
+    inputs:
+    - item: Copper Ingot
+      count: 1
+    - item: Iron Plate
+      count: 1
+    output:
+      item: Circuit
+      count: 1
+    seconds: 5
+  - machine: 3
+    inputs:
+    - item: Log
+      count: 1
+    output:
+      item: Planks
+      count: 4
+    seconds: 2
+  - machine: 3
+    inputs:
+    - item: Planks
+      count: 1
+    - item: Coal
+      count: 1
+    output:
+      item: Torch
+      count: 4
+    seconds: 2
+  - machine: 3
+    inputs:
+    - item: Iron Plate
+      count: 2
+    - item: Iron Gear
+      count: 1
+    output:
+      item: Conveyor Belt
+      count: 2
+    seconds: 4
+  - machine: 3
+    inputs:
+    - item: Stone
+      count: 8
+    - item: Iron Plate
+      count: 2
+    output:
+      item: Smelter
+      count: 1
+    seconds: 8
+  - machine: 3
+    inputs:
+    - item: Iron Plate
+      count: 6
+    - item: Iron Gear
+      count: 2
+    - item: Circuit
+      count: 2
+    output:
+      item: Assembler
+      count: 1
+    seconds: 10
+  paletteStartTile: 91
